@@ -5,5 +5,5 @@
 > API в разработке
 
 * [Перечень доступных методов](https://github.com/Parad1seF0x/lpapi/wiki/methods)
-* Список и описание ошибок
+* [Список и описание ошибок](https://github.com/Parad1seF0x/lpapi/wiki/errors)
 * Взаимодействие
